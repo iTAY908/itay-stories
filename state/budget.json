@@ -1,1 +1,13 @@
-{"vidiq_credits_left": 30, "song_cost_vidiq": 25, "note": "Update after every generation. Below one song's cost: stop and report."}
+{
+ "vidiq_credits_left": 30,
+ "song_cost_vidiq": 25,
+ "note": "Update after every generation. Below one song's cost: stop and report.",
+ "suno_credits_left": 550,
+ "suno_plan": "Free (model v6-mini, monthly limit 100)",
+ "suno_cost_per_call": "measure on first use and record here",
+ "provider_order": [
+  "vidiq",
+  "suno",
+  "kolbo"
+ ]
+}
